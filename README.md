@@ -49,3 +49,10 @@ of accuracy on other speakers, devices, or reading styles.
 `android/app/src/main/AndroidManifest.xml` already declares
 `android.permission.RECORD_AUDIO`; the app also requests microphone permission
 at runtime.
+
+
+## Related Repository
+
+The Python backend for this project is available here:
+
+[ VibeVoice Backend ](https://github.com/thanveer0007/vibevoice-backend)
