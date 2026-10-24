@@ -1,0 +1,21 @@
+
+# Flutter generated files
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE files
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local voice recordings
+*.wav
+*.mp3
+*.m4a
